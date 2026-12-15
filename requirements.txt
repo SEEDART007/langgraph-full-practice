@@ -3,3 +3,6 @@ langchain
 langsmith
 python-dotenv
 langchain-groq
+langchain-tavily
+langchain-mcp-adapters
+mcp
